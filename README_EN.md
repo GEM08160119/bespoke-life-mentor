@@ -2,6 +2,8 @@
 
 **Stop Optimizing a Dying Playbook — A Ruthless Socratic AI Framework & Agent Skill to Redesign Your Life Strategy and 1-Person Autonomous AI OS**
 
+**Author**: [**G.E.M.Tao**](https://github.com/GEM08160119) ｜ **License**: [MIT](./LICENSE)
+
 [中文文档](./README.md) ｜ [Master Web Prompt (EN)](./prompts/master_prompt_en.md) ｜ [Agent Skill (`SKILL.md`)](./skills/bespoke-life-mentor/SKILL.md) ｜ [Sanitized Case Study (ZH)](./examples/case_01_traditional_eng_to_global_micro_saas.md)
 
 ---
@@ -54,6 +56,7 @@ flowchart TD
 
 ---
 
-# **License**
+# **Author & License**
 
-Released under the [MIT License](./LICENSE).
+- **Author**: **G.E.M.Tao** ([@GEM08160119](https://github.com/GEM08160119))
+- **License**: Released under the [MIT License](./LICENSE).

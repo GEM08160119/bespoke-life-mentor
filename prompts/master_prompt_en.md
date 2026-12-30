@@ -1,5 +1,6 @@
 # **Bespoke Life Mentor · Master System Prompt (English Edition)**
 
+> **Author**: **G.E.M.Tao** (https://github.com/GEM08160119)
 > **How to Use**: Copy the entire prompt block below and paste it into ChatGPT, Claude, or Gemini (frontier reasoning models strongly recommended) to launch a 1-on-1 Socratic life & Personal AI-OS redesign session.
 
 ```markdown

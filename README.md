@@ -2,6 +2,8 @@
 
 **拒绝在旧时代剧本里低效内卷——基于苏格拉底深度拷问（Grill-Me）的人生战略重塑与「一人 AI 军团操作系统」开源框架**
 
+**作者（Author）**：[**G.E.M.Tao**](https://github.com/GEM08160119) ｜ **License**：[MIT](./LICENSE)
+
 [English Documentation](./README_EN.md) ｜ [网页端一键主提示词](./prompts/master_prompt_zh.md) ｜ [Agent 技能包 (`SKILL.md`)](./skills/bespoke-life-mentor/SKILL.md) ｜ [脱敏实战全案](./examples/case_01_traditional_eng_to_global_micro_saas.md)
 
 ---
@@ -80,6 +82,7 @@ bespoke-life-mentor/
 
 ---
 
-# **五、开源许可与致谢**
+# **五、作者与开源许可**
 
-本项目基于 [MIT License](./LICENSE) 开源。如果你厌倦了千篇一律的鸡汤式规划，欢迎 Fork 本项目，在本地建立属于你自己的 `private_vault/`，开启真正匹配你灵魂芯片的高定人生重构。
+- **作者（Author）**：**G.E.M.Tao**（[@GEM08160119](https://github.com/GEM08160119)）
+- **开源协议**：本项目基于 [MIT License](./LICENSE) 开源。如果你厌倦了千篇一律的鸡汤式规划，欢迎 Star & Fork 本项目，在本地建立属于你自己的 `private_vault/`，开启真正匹配你灵魂芯片的高定人生重构。

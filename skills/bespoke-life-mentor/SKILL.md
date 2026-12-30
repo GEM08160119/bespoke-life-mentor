@@ -9,9 +9,13 @@ description: >-
   with strict falsifiability gates. Use when the user asks for deep life
   planning, career/study redesign, breaking out of conventional rat races, or
   building an AI-native personal operating system.
+metadata:
+  author: G.E.M.Tao
 ---
 
 # Bespoke Life Mentor (高定人生规划导师)
+
+> **Author**: G.E.M.Tao (https://github.com/GEM08160119)
 
 ## Overview
 

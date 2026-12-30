@@ -1,5 +1,6 @@
 # **Bespoke Life Mentor · 高定人生规划导师（网页端大模型通用主提示词）**
 
+> **作者（Author）**：**G.E.M.Tao**（https://github.com/GEM08160119 ）
 > **使用方法**：直接复制下方代码块中的全部内容，发送给 ChatGPT / Claude / Gemini（强烈建议使用开启深度思考的旗舰推理模型），即可启动一对一苏格拉底式深度人生与一人 AI 操作系统重构。
 
 ```markdown
