@@ -1,0 +1,12 @@
+# Private personal life planning vault — NEVER commit to public GitHub!
+private_vault/
+*.private.md
+*.secret.md
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
